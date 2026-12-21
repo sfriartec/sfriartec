@@ -55,6 +55,35 @@ header .logo {
     display: block;
     margin-left: auto;
     margin-right: auto;
+  /* Logotipo completo no celular */
+header {
+    overflow: visible !important;
+    height: auto !important;
+    min-height: fit-content !important;
+}
+
+header img {
+    object-fit: contain !important;
+}
+
+header .logo,
+header .logo-container,
+header .brand {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+    white-space: normal !important;
+    text-align: center !important;
+}
+
+header .logo *,
+header .logo-container *,
+header .brand * {
+    max-width: 100% !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
 }
   img {
     height: auto;
